@@ -20,7 +20,7 @@
 ## 성능과 운영 판단
 
 - **[vLLM Serving Lab](https://github.com/hskim-solv/vllm-serving-lab)** · L4 한 장에서 동시성을 16에서 64로 올리자 출력 처리량은 약 1.5배가 됐지만 첫 토큰 지연 p95는 2.32초에서 8.45초로 늘었습니다. [측정 자료](https://github.com/hskim-solv/vllm-serving-lab/tree/main/results/table1/20261218-1048) · 조건별 1회, 완료 요청 수가 다릅니다.
-- **[제조 일정 최적화 실습](https://github.com/hskim-solv/hskim-solv/tree/main/projects/production-scheduling-lab)** · 주문 순서를 바꾸면 총 지각이 6분에서 4분으로 줄지만 한 주문은 더 늦어집니다. 어느 주문이 손해를 보는지 표시하고 검토를 요청합니다. [예시 결과](https://github.com/hskim-solv/hskim-solv/blob/main/projects/production-scheduling-lab/evidence/tradeoff.json) · 단일 설비 합성 실습, 실제 ERP 연동 없음.
+- **[제조 일정 최적화 실습](https://github.com/hskim-solv/production-scheduling-lab)** · 주문 순서를 바꾸면 총 지각이 6분에서 4분으로 줄지만 한 주문은 더 늦어집니다. 어느 주문이 손해를 보는지 표시하고 검토를 요청합니다. [예시 결과](https://github.com/hskim-solv/production-scheduling-lab/blob/main/evidence/tradeoff.json) · 단일 설비 합성 실습, 실제 ERP 연동 없음.
 
 ## 확인 가능한 이력
 
