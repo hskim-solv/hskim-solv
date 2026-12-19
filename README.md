@@ -2,8 +2,7 @@
 
 **LLM · RAG · Agent 시스템과 시각 생성 AI를 만드는 AI 엔지니어 겸 강사**
 
-- **경력 6년 10개월** (2026.12 기준) — AI 엔지니어 · AI 강사
-- **코드잇 AI 엔지니어 부트캠프 주강사** (2025.05–2026.11): LLM · RAG · AI Agent · vLLM 추론 서빙 · GPU 학습 환경 · 커리큘럼 설계
+- **코드잇 AI 엔지니어 부트캠프 주강사** (4·9·16기, 누적 약 100명) · LLM · RAG · AI Agent · vLLM 추론 서빙 · GPU 학습 환경 · 커리큘럼 설계
 - 지금은 **프리랜서**로 같은 영역의 구현과 강의 교안을 함께 만들고 있습니다.
 
 `Python` · `LangGraph` · `RAG` · `vLLM` · `FastAPI` · `Qdrant / pgvector` · `Docker · Kubernetes` · `PyTorch`
@@ -18,7 +17,10 @@
 | **[BidMate-DocAgent](https://github.com/hskim-solv/BidMate-DocAgent)** | RFP 검색 실패·근거 부족·비교 질의 편향을 실패 모드로 정의하고 평가·CI로 막은 추출형 RAG | 메타데이터 우선 검색, 비교 질의 balanced top-k, 인용 고정(citation lock), ablation + PR 회귀 게이트 | [모듈 맵](https://github.com/hskim-solv/BidMate-DocAgent/blob/main/docs/architecture/module-map.md) · [실패 모드 케이스](https://github.com/hskim-solv/BidMate-DocAgent/blob/main/docs/case-studies/failure-modes.md) · [라이브 데모](https://huggingface.co/spaces/hskim-solv/bidmate-docagent) |
 | **[dessert-ad-studio](https://github.com/hskim-solv/dessert-ad-studio)** | 상품 사진 한 장으로 광고 문구·이미지·한글 배너를 만드는 생성형 AI 서비스 | Streamlit 스튜디오 + FastAPI, LangGraph 승인·중단 워크플로, 결정형 한글 오버레이, pgvector, Docker/Kubernetes·Triton 배포 | [아키텍처](https://github.com/hskim-solv/dessert-ad-studio/blob/main/README.md#architecture) · [증거 색인](https://github.com/hskim-solv/dessert-ad-studio/blob/main/docs/evidence/README.md) |
 
-세 저장소 모두 자격증명 없이 공개 코드로 다시 실행할 수 있게 정리해 두었습니다. 실행 명령과 검증 범위는 각 저장소 README에 있습니다.
+## 성능과 운영 판단
+
+- **[vLLM Serving Lab](https://github.com/hskim-solv/vllm-serving-lab)** · L4 한 장에서 동시성을 16에서 64로 올리자 출력 처리량은 약 1.5배가 됐지만 첫 토큰 지연 p95는 2.32초에서 8.45초로 늘었습니다. [측정 자료](https://github.com/hskim-solv/vllm-serving-lab/tree/main/results/table1/20261218-1048) · 조건별 1회, 완료 요청 수가 다릅니다.
+- **[제조 일정 최적화 실습](https://github.com/hskim-solv/hskim-solv/tree/main/projects/production-scheduling-lab)** · 주문 순서를 바꾸면 총 지각이 6분에서 4분으로 줄지만 한 주문은 더 늦어집니다. 어느 주문이 손해를 보는지 표시하고 검토를 요청합니다. [예시 결과](https://github.com/hskim-solv/hskim-solv/blob/main/projects/production-scheduling-lab/evidence/tradeoff.json) · 단일 설비 합성 실습, 실제 ERP 연동 없음.
 
 ## 확인 가능한 이력
 
